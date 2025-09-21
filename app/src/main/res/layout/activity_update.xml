@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".UpdateActivity">
+
+    <TextView
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:textSize="22sp"
+        android:text="Update Compaints"
+        android:textColor="@color/purple"
+        android:textStyle="bold"
+        android:layout_marginLeft="25dp"/>
+
+    <EditText
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:elevation="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:gravity="top"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/edit_shape"
+        android:hint="Username"
+        android:inputType="textPersonName"
+        android:id="@+id/Updatetitle"
+        android:paddingTop="10dp"
+        android:paddingLeft="10dp"
+        android:textColor="@color/purple"
+        android:textColorHint="@color/purple"/>
+
+    <EditText
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:elevation="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:gravity="top"
+        android:layout_marginLeft="16dp"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/edit_shape"
+        android:paddingTop="10dp"
+        android:hint="Update Your Compaint"
+        android:inputType="textPersonName"
+        android:id="@+id/updateDescription"
+        android:paddingLeft="10dp"
+        android:textColor="@color/purple"
+        android:textColorHint="@color/purple"/>
+
+    <Button
+        android:id="@+id/updatebutton"
+        android:clickable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:elevation="2dp"
+        android:text="Save"
+        android:backgroundTint="@color/purple"
+        android:textColor="@color/white"
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="26dp"
+        android:textSize="20dp"
+        android:layout_marginRight="16dp"
+        android:layout_width="350dp"
+        android:layout_height="50dp"/>
+</LinearLayout>

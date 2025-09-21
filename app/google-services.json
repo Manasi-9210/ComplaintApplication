@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "53085042176",
+    "project_id": "quickfixhub-2efb3",
+    "storage_bucket": "quickfixhub-2efb3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53085042176:android:850fa3fe2a50fc2ab8cae5",
+        "android_client_info": {
+          "package_name": "com.example.quickfixhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBonU-59RSHGGqMRJ3qClgZ0x5TDeI3fx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
